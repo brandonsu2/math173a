@@ -7,7 +7,7 @@ print(data.columns)
 x = data['x'].values
 y = data['y'].values
 
-plt.figure(figsize=(8, 6))
+plt.figure()
 plt.scatter(x, y)
 
 plt.title('Scatter Plot of Ellipse Data')
